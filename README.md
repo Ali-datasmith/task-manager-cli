@@ -1,3 +1,6 @@
+<img width="1024" height="434" alt="image" src="https://github.com/user-attachments/assets/a85851c4-ebce-465e-b08f-f57c83c89772" />
+
+
 # ✅ Task Manager CLI
 
 A command-line Task Manager built with **Python OOP** and decorators.
@@ -47,5 +50,5 @@ python src/task_manager.py
 
 ## 👤 Author
 
-**Muhammad Ali Rajput** — Python Developer  
+**Ali-datasmith** — Python Developer  
 [GitHub](https://github.com/Ali-datasmith)
